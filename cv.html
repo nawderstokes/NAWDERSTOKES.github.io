@@ -4,25 +4,73 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV | Nawder Stokes</title>
+  <script>
+    try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters: [
+    {left: '$$', right: '$$', display: true},
+    {left: '$', right: '$', display: false}]});"></script>
   <meta name="description" content="Personal academic page of Nawder Stokes, theoretical physics graduate.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header><div class="wrap">
-    <p class="name">Nawder Stokes</p>
+    <div class="bar">
+        <p class="name">Nawder Stokes</p>
+        <button id="theme-toggle" type="button">Dark / Light</button>
+    </div>
     <nav>
       <a href="index.html">Home</a>
       <a href="research.html">Research</a>
       <a href="code.html">Code</a>
       <a href="cv.html" class="active" >CV</a>
+      <a href="topics.html">Topics</a>
     </nav>
   </div></header>
 
   <main><div class="wrap">
     <h1>CV</h1>
-    <p>TODO: Add CV</p>
+    <p>
+    <a class="btn secondary" href="files/stokes-cv.pdf">Download CV (PDF)</a>
+    <a class="btn secondary" href="files/stokes-masterthesis.pdf">Master's thesis (PDF)</a>
+    </p>
+
+    <h2>Education</h2>
+    <p>TODO: degree, university, years (one line each).</p>
+
+    <h2>Research experience</h2>
+    <p>TODO: one line per project, linking to the Research page.</p>
+
+    <h2>Skills</h2>
+    <p>Julia, Python, Mathematica, $\LaTeX$, Jupyter, git</p>
+
+    <h2>Languages</h2>
+    <p>English (native), French and German (fluent), Spanish and Danish (A1)</p>
+
+    <h2>Contact</h2>
+    <p>TODO: email, GitHub, optionally LinkedIn or ORCID.</p>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
+<script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var root = document.documentElement;
+    var current = root.getAttribute("data-theme") ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+  });
+</script>
 </body>
 </html>

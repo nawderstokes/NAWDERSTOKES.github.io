@@ -4,25 +4,113 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research | Nawder Stokes</title>
+  <script>
+    try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters: [
+    {left: '$$', right: '$$', display: true},
+    {left: '$', right: '$', display: false}]});"></script>
   <meta name="description" content="Personal academic page of Nawder Stokes, theoretical physics graduate.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header><div class="wrap">
-    <p class="name">Nawder Stokes</p>
+    <div class="bar">
+        <p class="name">Nawder Stokes</p>
+        <button id="theme-toggle" type="button">Dark / Light</button>
+    </div>
     <nav>
       <a href="index.html">Home</a>
       <a href="research.html" class="active" >Research</a>
       <a href="code.html">Code</a>
       <a href="cv.html">CV</a>
+      <a href="topics.html">Topics</a>
     </nav>
   </div></header>
 
   <main><div class="wrap">
     <h1>Research</h1>
-    <p>TODO Add research experience.</p>
+
+    <h2>Research Interests</h2>
+    <p>TODO: 3 to 4 sentences on the questions you care about and where you want to go in a PhD.</p>
+
+    <h2>Current projects</h2>
+
+    <article class="card">
+    <h2>Regular black holes from pure gravity</h2>
+    <p class="meta"><span class="status">In progress</span> · Independent project · started 2026</p>
+    <p>TODO: Add the question, your approach, and the result, with 4 to 6 sentences for a physicist outside the subfield.</p>
+    <div class="tags">
+    <a href="topics/black-holes.html">Black Holes</a>
+    <a href="topics/horndeski-theory.html">Horndeski Theory</a>
+    </div>
+    <!-- <a class="btn" href="files/stokes-sidm-report.pdf">Progress Report (PDF)</a> -->
+    </article>
+
+    <article class="card">
+    <h2>Horizon ladders in higher dimensions</h2>
+    <p class="meta"><span class="status">In progress</span> · Independent project · started 2026</p>
+    <p>TODO: Add the question, your approach, and the result, with 4 to 6 sentences for a physicist outside the subfield.</p>
+    <div class="tags">
+    <a href="topics/cst.html">Causal Set Theory</a>
+    </div>
+    <!-- <a class="btn" href="files/stokes-sidm-report.pdf">Progress Report (PDF)</a> -->
+    </article>
+
+    <h2>Finished projects</h2>
+
+    <article class="card">
+    <h2>Erasmus project: A study of SIDM in the frequent-collisions regime</h2>
+    <p class="meta">6-month research project · 2026 · Supervisor: Mads T. Frandsen</p>
+    <p>TODO: Add the question, your approach, and the result, with 4 to 6 sentences for a physicist outside the subfield.</p>
+    <div class="tags">
+    <a href="topics/sidm.html">Self-Interacting Dark Matter (SIDM)</a>
+    </div>
+    <a class="btn secondary" href="files/stokes-sidm-report.pdf">Project Report (PDF)</a>
+    </article>
+
+    <article class="card">
+    <h2>Master's project: Shining a light on horizons in black hole causal set</h2>
+    <p class="meta">Master's thesis · 2025/2026 · Supervisor: Astrid Eichhorn</p>
+    <p>TODO: Add the question, your approach, and the result, with 4 to 6 sentences for a physicist outside the subfield.</p>
+    <div class="tags">
+    <a href="topics/quantum-gravity.html">Quantum Gravity</a>
+    <a href="topics/black-holes.html">Black Holes</a>
+    </div>
+    <a class="btn secondary" href="files/stokes-masterthesis.pdf">Thesis (PDF)</a>
+    </article>
+
+    <article class="card">
+    <h2>Bachelor's project: On the scale-free gravity model of Horndeski theory and its cosmological adaptability</h2>
+    <p class="meta">Bachelor's project · 2023 · Supervisor: Luca Amendola</p>
+    <p>TODO</p>
+    <div class="tags">
+    <a href="topics/horndeski-theory.html">Horndeski Theory</a>
+    </div>
+    <a class="btn secondary" href="files/stokes-bachelorthesis.pdf">Thesis (PDF)</a>
+    </article>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
+<script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var root = document.documentElement;
+    var current = root.getAttribute("data-theme") ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+  });
+</script>
 </body>
 </html>
