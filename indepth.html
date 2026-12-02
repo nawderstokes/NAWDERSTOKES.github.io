@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>In-depth | Nawder Stokes</title>
+  <script>
+    try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters: [
+    {left: '$$', right: '$$', display: true},
+    {left: '$', right: '$', display: false}]});"></script>
+  <meta name="description" content="Personal academic page of Nawder Stokes, theoretical physics graduate.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div class="wrap">
+    <div class="bar">
+        <p class="name">Nawder Stokes</p>
+        <button id="theme-toggle" type="button">Dark / Light</button>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="code.html">Code</a>
+      <a href="cv.html">CV</a>
+      <a href="indepth.html" class="active" >In-depth</a>
+    </nav>
+  </div></header>
+
+  <main>
+    <div class="wrap">
+    <h1>Projects in depth</h1>
+    <p>Longer write-ups of my projects, with the background needed to follow them.</p>
+
+    <a class="card card-link" href="projects/masterthesis.html">
+      <h2>Master's project: Shining a light on horizons in black hole causal sets</h2>
+      <p>How does the horizon of a black-hole spacetime emerge from discrete quantum gravity?</p>
+    </a>
+
+    <a class="card card-link" href="projects/qtgravityproject.html">
+      <h2>Quasi-topological gravity</h2>
+      <p>How does the landscape of regular deformations from Schwarzschild spacetime look?</p>
+    </a>
+
+    <a class="card card-link" href="projects/erasmusproject.html">
+      <h2>Erasmus project: A study of SIDM in the frequent-collisions regime</h2>
+      <p>How can self-interacting dark matter be simulated in a more realistic way?</p>
+    </a>
+
+    <a class="card card-link" href="projects/bachelorthesis.html">
+      <h2>Bachelor's project: On the scale-free gravity model of Horndeski theory and its cosmological adaptability</h2>
+      <p>How can Horndeski theory solve the cosmological constant problem?</p>
+    </a>
+
+    <h1>Topics</h1>
+    <p>Short introductions to the subjects behind my work.</p>
+
+    <a class="card card-link" href="topics/cst.html">
+    <h2>Causal Set Theory</h2>
+    <p>A uniquely original approach to the problem of quantum gravity, where spacetime is postulated to be fundamentally discrete.</p>
+    </a>
+
+    <a class="card card-link" href="topics/quantum-gravity.html">
+    <h2>Quantum Gravity</h2>
+    <p>Following the realisation that General Relativity as a quantum field theory of metric perturbations is perturbatively non-renormalisable, many very different approaches have been proposed to solve the problem of quantum gravity.</p>
+    </a>
+
+    <a class="card card-link" href="topics/black-holes.html">
+    <h2>Black Holes</h2>
+    <p>Whereas the idea of an astronomical object with such a gravitational pull that light itself cannot escape exists for at least two centuries, it is only since 1916 that there is a theoretical model for them and only since 2019 that we have photographic evidence of a black hole.</p>
+    </a>
+
+    <a class="card card-link" href="topics/qtgravity.html">
+    <h2>Quasi-Topological Gravity</h2>
+    <p>While the unique static spherically symmetric solution vacuum solution (black hole solution) of General Relativity has a singular, a new method involving adding infinitely many terms to the action of General Relativity has found that generic regular solutions exist, including in the all important four-dimensional case.</p>
+    </a>
+
+    <a class="card card-link" href="topics/horndeski-theory.html">
+    <h2>Horndeski Theory</h2>
+    <p>Scalar-tensor theories, which sees a scalar field added to the metric field of General Relativity, are ubiquitous in modified gravity and string theory. Horndeski Theory is a special case scalar-tensor theory, where the field equations are at most second-order in derivatives. </p>
+    </a>
+
+    <a class="card card-link" href="topics/sidm.html">
+    <h2>Self-Interacting Dark Matter (SIDM)</h2>
+    <p>The cold dark matter of the standard ($\Lambda$CDM) model of cosmology is known suffer some small-scale problems, e.g. the cusp-core problem, where cold dark matter does not have the $\rho \sim \text{const.}$ profile near the galactic centre. In 2001, an alternative model, where dark matter interacts weakly with itself has been put forward to solve these issues. </p>
+    </a>
+  </div>
+  </main>
+
+  <footer><div class="wrap">Last updated: December 2026</div></footer>
+<script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var root = document.documentElement;
+    var current = root.getAttribute("data-theme") ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+  });
+</script>
+</body>
+</html>

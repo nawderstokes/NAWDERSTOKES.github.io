@@ -124,3 +124,28 @@ header .bar { display: flex; justify-content: space-between; align-items: baseli
 a.card-link { display: block; text-decoration: none; color: inherit; }
 a.card-link:hover { border-color: var(--accent); }
 a.card-link h2 { color: var(--accent); }
+
+.cv-entry { margin: 0 0 1.2rem; }
+.cv-entry h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+.cv-entry p {
+  margin: .25rem 0 0;
+  font-size: .98rem;
+  font-style: italic;
+  color: var(--muted);
+}
+.cv-entry .dates {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: .85rem;
+  font-weight: normal;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.cv-entry ul { margin: .3rem 0 0; padding-left: 1.1rem; }
+
+.card p:not(.meta) {
+  font-style: italic;
+}
