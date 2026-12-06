@@ -4,8 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Horndeski Theory</title>
+  <script>
+    try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <meta name="description" content="A short introduction to horndeski theory.">
-  <!-- same theme script, fonts and KaTeX block as your other pages -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters: [
+    {left: '$$', right: '$$', display: true},
+    {left: '$', right: '$', display: false}]});"></script>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -29,17 +44,43 @@
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
     <h1>Horndeski Theory</h1>
 
-    <h2>The problem</h2>
-    <p>TODO</p>
+    <p>Horndeski theory is arguably the most famous example of a scalar-tensor theory, where the gravitational field $g_{\mu\nu}(x)$ of Einstein's General Relativity is supplemented by a scalar field $\phi(x)$. The modern goal of this approach is to describe dark energy dynamically, i.e. through the presence of a scalar particle. The speciality of Horndeski theory is that this additional field is added in such a way that the field equations for the gravitational field and the scalar field are second-order in derivatives.</p>
 
-    <h2>Main approaches</h2>
-    <p>TODO</p>
+    <h2> Historical background </h2>
+
+    <h2>The Horndeski action</h2>
+    <p>The (vacuum) Horndeski action is given by
+      $$ S = \int \mathrm d^4x \sqrt{-g} \sum_{i=2}^5 \mathcal{L}_i $$
+      with 
+      $$\begin{split} \mathcal{L}_2 &= G_2(\phi, X) \,, \\ 
+      \mathcal{L}_3 &= - G_3(\phi, X) \Box \phi \,, \\
+      \mathcal{L}_4 &= G_4(\phi, X) R - 2 \partial_X G_4 \left[(\Box \phi)^2 - (\nabla_\mu \nabla_\nu \phi)^2 \right] \,, \\
+      \mathcal{L}_5 &= G_5(\phi, X) G_{\mu\nu} \nabla^\mu \nabla^\nu \phi + \frac{\partial_X G_5}{3} \left[(\Box \phi)^3 - 3\Box \phi (\nabla_\mu \nabla_\nu \phi)^2 + 2(\nabla_\mu \nabla_\nu \phi)^3\right] \,,
+      \end{split}$$
+      and where $X = \nabla^\mu \phi \nabla_\alpha \phi$. The functions $G_i$ can be chosen arbitrarily, such that Horndeski theory contains a wide range of different actions, all with the property that the field equations are at most second-order in derivatives. <br> 
+      The choices $G_2 = -2\Lambda$, $G_4 = 1$ and $G_3 = 0 = G_5$ recover Einstein's gravity with a cosmological constant. To satisfy the homogeneity and isotropy assumptions of modern cosmology, the scalar field is usually chosen to be only time-dependent, thus $X = -\dot{\phi}$. <br>
+      <!-- To make the link to standard cosmology apparent, one often evaluates the field equations  -->
+      </p>
 
     <h2>Where my work fits</h2>
-    <p>TODO, with links to your projects, e.g. <a href="../research.html">Research</a>.</p>
+    <p>My bachelor's research project amounted to considering the case $$\partial_\phi G_4 = 2X \partial_X G_3 \,.$$
+      This implies the relations 
+      $$\begin{split}
+      G_3 &= \frac{1}{2} f'(\phi) \ln X \,, \\ G_4 &= f(\phi) \,. 
+      \end{split}$$
+      As is explained in more detail <a href="../projects/bachelorthesis.html">here</a>, this special choice of functions $G_3$ and $G_4$ has the physical interpretation that local gravity experiments would not observe the scalar field.</p>
 
     <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <div class="csl-bib-body" style="line-height: 1.35; ">
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[1]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">T. Kobayashi, ‘Horndeski theory and beyond: a review’, <i>Rep. Prog. Phys.</i>, vol. 82, no. 8, p. 086901, Aug. 2019, doi: <a href="https://doi.org/10.1088/1361-6633/ab2429">10.1088/1361-6633/ab2429</a>.</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1088%2F1361-6633%2Fab2429&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Horndeski%20theory%20and%20beyond%3A%20a%20review&amp;rft.jtitle=Reports%20on%20Progress%20in%20Physics&amp;rft.stitle=Rep.%20Prog.%20Phys.&amp;rft.volume=82&amp;rft.issue=8&amp;rft.aufirst=Tsutomu&amp;rft.aulast=Kobayashi&amp;rft.au=Tsutomu%20Kobayashi&amp;rft.date=2019-08-01&amp;rft.pages=086901&amp;rft.issn=0034-4885%2C%201361-6633"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[2]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. D. Felice, T. Kobayashi, and S. Tsujikawa, ‘Effective gravitational couplings for cosmological perturbations in the most general scalar-tensor theories with second-order field equations’, <i>Physics Letters B</i>, vol. 706, no. 2–3, pp. 123–133, Dec. 2011, doi: <a href="https://doi.org/10.1016/j.physletb.2011.11.028">10.1016/j.physletb.2011.11.028</a>.</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1016%2Fj.physletb.2011.11.028&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Effective%20gravitational%20couplings%20for%20cosmological%20perturbations%20in%20the%20most%20general%20scalar-tensor%20theories%20with%20second-order%20field%20equations&amp;rft.jtitle=Physics%20Letters%20B&amp;rft.stitle=Physics%20Letters%20B&amp;rft.volume=706&amp;rft.issue=2-3&amp;rft.aufirst=Antonio%20De&amp;rft.aulast=Felice&amp;rft.au=Antonio%20De%20Felice&amp;rft.au=Tsutomu%20Kobayashi&amp;rft.au=Shinji%20Tsujikawa&amp;rft.date=2011-12&amp;rft.pages=123-133&amp;rft.spage=123&amp;rft.epage=133&amp;rft.issn=03702693"></span>
+  </div>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>

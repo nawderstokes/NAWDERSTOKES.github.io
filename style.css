@@ -149,3 +149,21 @@ a.card-link h2 { color: var(--accent); }
 .card p:not(.meta) {
   font-style: italic;
 }
+
+main p { text-wrap: pretty; }
+h1, h2, h3 { text-wrap: balance; }
+
+main p, main li, .card {
+  overflow-wrap: break-word;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+body {
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  text-rendering: optimizeLegibility;
+}
