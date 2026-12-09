@@ -14,6 +14,10 @@
   --accent: #7aa7f0;
   --border: #2e2e2c;
 }
+:root[data-theme="dark"] figure img { filter: brightness(.9); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) figure img { filter: brightness(.9); }
+}
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #161616;
@@ -166,4 +170,48 @@ body {
   font-kerning: normal;
   font-variant-ligatures: common-ligatures;
   text-rendering: optimizeLegibility;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 34rem;          /* default size; override per figure below */
+  margin: 1.5rem auto;
+  padding: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+figure img {
+  background: #fff;
+  padding: 6px;
+  border-radius: 4px;
+  display: block;
+  width: 100%;
+  height: auto;              /* keeps the proportions */
+  max-height: 32rem;
+  object-fit: contain;
+}
+
+figcaption {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: .82rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--muted);
+  text-align: left;
+  padding: .5rem .3rem .2rem;
+  text-align: center;
+}
+
+figure.fig-small  { max-width: 10rem; }
+figure.fig-medium { max-width: 20rem; }
+figure.fig-large  { max-width: 100%; }
+
+main p, main li {
+  text-align: justify;
+  hyphens: auto;
+  text-wrap: pretty;
 }
