@@ -67,18 +67,31 @@
       \mathcal{L}_5 &= G_5(\phi, X) G_{\mu\nu} \nabla^\mu \nabla^\nu \phi + \frac{\partial_X G_5}{3} \left[(\Box \phi)^3 - 3\Box \phi (\nabla_\mu \nabla_\nu \phi)^2 + 2(\nabla_\mu \nabla_\nu \phi)^3\right] \,,
       \end{split}$$
       <p>and where $X = \nabla^\mu \phi \nabla_\alpha \phi$. The functions $G_i$ can be chosen arbitrarily, such that Horndeski theory contains a wide range of different actions, all with the property that the field equations are at most second-order in derivatives. <br> 
-      The choices $G_2 = -2\Lambda$, $G_4 = 1$ and $G_3 = 0 = G_5$ recover Einstein's gravity with a cosmological constant. To satisfy the homogeneity and isotropy assumptions of modern cosmology, the scalar field is usually chosen to be only time-dependent, thus $X = -\dot{\phi}$. <br>
-      <!-- To make the link to standard cosmology apparent, one often evaluates the field equations  -->
-      </p>
+      The choices $G_2 = -2\Lambda$, $G_4 = 1$ and $G_3 = 0 = G_5$ recover Einstein's gravity with a cosmological constant. To satisfy the homogeneity and isotropy assumptions of modern cosmology, the scalar field is usually chosen to be only time-dependent, thus $X = -\dot{\phi}$. Furthermore, since the recent measurements of a neutron star-black hole merger, it has become common to set $\partial_X G_4 = 0 = G_5$ to accommodate that result. <br>
+      Finally, to make the link to standard cosmology apparent, one often evaluates the field equations on the background spacetime</p>
+      $$\mathrm ds^2 = - N(t)^2 \mathrm dt^2 + a(t)^2 \delta_{ij} \mathrm dx^i \mathrm dx^j \,,$$
+        <p>which is a (spatially) flat FLRW metric (named after its inventors Friedmann, Lemaître, Robertson and Walker).</p>
+      
+    <h2> Cosmological perturbation theory </h2>
+    <p> In the context of cosmology, it is useful to consider one step beyond the cosmological principle. Indeed, the universe may be homogeneous and isotropic on large scales, but this only holds on average. Thus, the usual procedure is to consider the metric</p>
+      $$\mathrm ds^2 = - (1 + 2\Psi(x)) \mathrm dt^2 + a(t)^2 (1 - 2\Psi(x)) \delta_{ij} \mathrm dx^i \mathrm dx^j \,,$$
+        <p> where $\Psi$ and $\Phi$ are two potential function describing the clumping of matter, radiation, etc. They satisfy, in momentum space</p>
+        $$\begin{split} 
+        k^2 \Psi &= - \frac{1}{2} \delta\rho_m \,, \\
+        \Psi &= - \Phi \,,
+        \end{split} $$
+        <p>where $\delta\rho_m $ is the first-order perturbation from the average matter density in the Universe. The above metric is by no means the unique choice of a perturbed (flat) FLRW metric, rather simply the choice of so-called 'Newtonian gauge'. <br>
+        At this stage, we have yet to include the effects of Horndeski theory (or any other modification of gravity, for that matter). This is done by writing</p>
+        $$
+        k^2 \Psi = - \frac{1}{2} \Upsilon \delta\rho_m \,,
+        $$
+        <p>where $\Upsilon$ characterizes the modification from General Relativity. The dependence of $\Upsilon$ on the Horndeski Lagrangian function $G_i$ has been shown to be</p>
+          $$\Upsilon = h_1 \left(1 + \frac{\alpha_t k^2}{m^2 + k^2}\right)\,,$$
+          <p>where $h_1$ and $\alpha_t$ have a convoluted functional dependence on $G_i$, $m$ is the effective mass of the scalar field. This equation is the starting point of the study of the effect of modified gravity on (observed) matter perturbations.
+    </p>
 
     <h2>Where my work fits</h2>
-    <p>My bachelor's research project amounted to considering the case</p>
-      $$\partial_\phi G_4 = 2X \partial_X G_3 \,.$$
-      <p>This implies the relations</p>
-      $$\begin{split}
-      G_3 &= \frac{1}{2} f'(\phi) \ln X \,, \\ G_4 &= f(\phi) \,. 
-      \end{split}$$
-      <p>As is explained in more detail <a href="../projects/bachelorthesis.html">here</a>, this special choice of functions $G_3$ and $G_4$ has the physical interpretation that local gravity experiments would not observe the scalar field.</p>
+    <p>My bachelor's research project amounted to considering the case $\Upsilon = h_1$, where there is no dependence on the effective mass $m$ of the scalar field. This has the physical interpretation that the scalar field is invisible to local gravity experiments. <a href="../projects/bachelorthesis.html">Read more here.</a></p>
 
     <h2>Further reading</h2>
     <div class="csl-bib-body" style="line-height: 1.35; ">
