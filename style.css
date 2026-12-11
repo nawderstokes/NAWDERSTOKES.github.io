@@ -176,13 +176,17 @@ figure {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 34rem;          /* default size; override per figure below */
+  max-width: 25rem;          /* default size; override per figure below */
   margin: 1.5rem auto;
   padding: 6px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 6px;
 }
+
+figure.fig-small  { max-width: 10rem; }
+figure.fig-medium { max-width: 25rem; }
+figure.fig-large  { max-width: 50rem; }
 
 figure img {
   background: #fff;
@@ -191,8 +195,6 @@ figure img {
   display: block;
   width: 100%;
   height: auto;              /* keeps the proportions */
-  max-height: 32rem;
-  object-fit: contain;
 }
 
 figcaption {
@@ -201,14 +203,9 @@ figcaption {
   font-style: italic;
   line-height: 1.45;
   color: var(--muted);
-  text-align: left;
   padding: .5rem .3rem .2rem;
   text-align: center;
 }
-
-figure.fig-small  { max-width: 10rem; }
-figure.fig-medium { max-width: 20rem; }
-figure.fig-large  { max-width: 100%; }
 
 main p, main li {
   text-align: justify;

@@ -46,17 +46,101 @@
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
     <h1>Causal Set Theory</h1>
 
-    <h2>The problem</h2>
-    <p>TODO</p>
+    Causal Set Theory (CST) is one of many approaches to the problem of quantum gravity. As we will see below, it postulates that spacetime is fundamentally discrete. A useful analogy is how what humans perceive as liquids are in fact discrete at a microscopic scale. Thus, at a sufficiently microscopic scale (ambiguous on purpose) CST predicts the presence of so-called 'spacetime atoms'. One can arguably consider CST to be one of the more ambitious approaches to quantum gravity.
 
-    <h2>Main approaches</h2>
-    <p>TODO</p>
+    <h2>Introduction</h2>
+    <p>Causal Set Theory postulates that spacetime can be understand on a microscopic scale as a 'causal set', defined as a set $C$ with a relation $\prec$ satisfying
+      <ul>
+        <li> transitivity: $x \prec y \prec z \implies x \prec z \qquad \forall x, y, z \in C$, </li>
+        <li> acyclicity: $x \prec y \land y \prec x \implies x = y \qquad \forall x, y \in C$, </li>
+      </ul>
+      and furthermore, satisfying local finiteness:
+      $$({\rm Future}(x) \cap {\rm Past}(y)) \setminus \{x, y\} = [x, y] < \infty \,.$$
+      As the last property implies, the relation $\prec$ is modelled on the causal relation. Indeed, a Lorentzian (spacetime) manifold already satisfies the first two properties with $\prec$ the causal relation. The particularity of the causal set is its discrete feature, encompassed in the third property. 
+    </p>
+
+    <figure class="fig-large">
+      <img
+        src="../figures/tikz-factory.pdf"
+        alt="Causal set properties" />
+      <figcaption>An illustration of the properties of a causal set.</figcaption>
+    </figure>
+
+    <p>Formally, CST postulates the following:
+      <ul>
+        <li>Quantum Gravity is a quantum theory of causal sets.</li>
+        <li>A continuum spacetime $(M, g)$ is an approximation of an underlying causal set $C \sim (M, g)$ where
+      <ul>
+        <li>Order $\sim$ Causal Structure,</li>
+        <li>Number $\sim$ Volume Element.</li>
+      </li>
+      </ul>
+      </ul>
+      Note how in the formulation of the second postulate, the spacetime manifold is seen as the approximation, rather than the causal set. This is an important change of perspective that CST requires, by considering our human scale observations as approximative. <br>
+      The first postulate mentions quantum gravity but we have yet to discuss 'where the quantum is'. The quantum is in the path-sum. CST has a unique way, due to its positioning of causality (and thus Lorentzian geometry) as a fundamental precept, of making sense of the gravitational path-integral, i.e. of mapping
+      $$\int \mathcal{D}g \to \sum_{C \in \Omega} \,,$$
+      where $\Omega$ is an ensemble of causal sets. Nevertheless, in practice, working with $\Omega$ is hard, because of its enormous size: already for $n = 16$ points, there are approximately $4 \cdot 10^{15}$ unlabelled partially ordered sets.
+    </p>
+
+      <figure class="fig-large">
+      <img
+        src="../figures/causet_ensemble.pdf"
+        alt="Causal set ensemble" />
+      <figcaption>An illustration of a subset of the causal set ensemble, here with only causal sets that approximate flat spacetime.</figcaption>
+    </figure>
+
+    <h2>Studying causal sets</h2>
+    <p>
+      One of the long-term goals of CST is to grow causal sets from scratch following a quantum growth model. So far, only the concept of classical sequential growth in a cosmological application exists. There, one 'adds' a causal set point in each Plank time step and constructs the causal set ensemble by collecting all the possible causal sets that can be constructed in this way. <br>
+      Instead of using this method to create causal sets, one can instead create them by first using our knowledge of the continuum. Such causal sets are called 'manifoldlike' and makes use of the 'tablecloth trick':
+      <ul>
+        <li>Sprinkle $N$ points at random in some volume $V$ of spacetime, </li>
+        <li> Find causal relations following $-(t_2 - t_1)^2 + (x_2 - x_1)^2 \geq 0$, </li>
+        <li> Perform tablecloth trick, i.e. 'forget' the details of the manifold (and coordinates).</li>
+      </ul>
+      In the figure below, the tablecloth trick is illustrated through the example of Minkowski spacetime
+    </p>
+
+    <figure class="fig-large">
+      <img
+        src="../figures/tablecloth-trick.pdf"
+        alt="tablecloth trick" />
+      <figcaption>The tablecloth trick to create a manifoldlike causal set.</figcaption>
+    </figure>
+
+    <!-- <figure class="fig-medium">
+      <img
+        src="../figures/classical_growth.pdf"
+        alt="Causal set classical sequential growth" />
+      <figcaption>The idea behind growing causal sets through classical sequential growth.</figcaption>
+    </figure> -->
 
     <h2>Where my work fits</h2>
-    <p>TODO, with links to your projects, e.g. <a href="../research.html">Research</a>.</p>
+    <p>My research into CST as part of my master's thesis involved considering a particular example of manifoldlike causal set. Indeed, I analysed causal sets that approximate a black hole spacetime, Schwarzschild spacetime. The goal that we set ourselves was to flesh out the details of a 'discrete horizon', counterpart to the event horizon, a well-known feature of the Schwarzschild spacetime causal structure. Below is a causal set approximating $(1+1)d$ Schwarzschild spacetime, where the tilting of the lightcones is visible in how the causal relations are 'one-sided' in the region to the left of $r = r_s$. The details of the construction of this causal set and what we considered to define a discrete horizon can be found <a href="../research.html">here</a>.
+    </p>
+
+    <figure class="fig-large">
+      <img
+        src="../figures/schwarzschild-causet.pdf"
+        alt="schwarzschild-causet" />
+      <figcaption>A causal set approximating $(1+1)d$ Schwarzschild spacetime. The coordinates of the continuum spacetime are kept purposefully to appreciate the features of the causal structure of the black-hole spacetime.</figcaption>
+    </figure>
 
     <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <div class="csl-bib-body" style="line-height: 1.35; ">
+      <div class="csl-entry" style="clear: left; ">
+        <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[1]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">S. Surya, The causal set approach to quantum gravity, Living Rev Relativ <b>22</b>, 5 (2019).</div>
+      </div>
+      <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1007%2Fs41114-019-0023-1&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=The%20causal%20set%20approach%20to%20quantum%20gravity&amp;rft.jtitle=Living%20Reviews%20in%20Relativity&amp;rft.stitle=Living%20Rev%20Relativ&amp;rft.volume=22&amp;rft.issue=1&amp;rft.aufirst=Sumati&amp;rft.aulast=Surya&amp;rft.au=Sumati%20Surya&amp;rft.date=2019-12&amp;rft.pages=5&amp;rft.issn=2367-3613%2C%201433-8351&amp;rft.language=en"></span>
+      <div class="csl-entry" style="clear: left; ">
+        <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[2]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">D. P. Rideout and R. D. Sorkin, Classical sequential growth dynamics for causal sets, Phys. Rev. D <b>61</b>, 024002 (1999).</div>
+      </div>
+      <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1103%2FPhysRevD.61.024002&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Classical%20sequential%20growth%20dynamics%20for%20causal%20sets&amp;rft.jtitle=Physical%20Review%20D&amp;rft.stitle=Phys.%20Rev.%20D&amp;rft.volume=61&amp;rft.issue=2&amp;rft.aufirst=D.%20P.&amp;rft.aulast=Rideout&amp;rft.au=D.%20P.%20Rideout&amp;rft.au=R.%20D.%20Sorkin&amp;rft.date=1999-12-13&amp;rft.pages=024002&amp;rft.issn=0556-2821%2C%201089-4918&amp;rft.language=en"></span>
+      <div class="csl-entry" style="clear: left; ">
+        <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[3]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. Eichhorn, P. Gamito, and N. Stokes, <i>Towards Black-Hole Horizons and Geodesic Focusing in Causal Sets</i>.</div>
+      </div>
+      <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.48550%2FARXIV.2605.06813&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=preprint&amp;rft.title=Towards%20black-hole%20horizons%20and%20geodesic%20focusing%20in%20causal%20sets&amp;rft.rights=arXiv.org%20perpetual%2C%20non-exclusive%20license&amp;rft.description=The%20event%20horizon%20of%20a%20black%20hole%20is%20arguably%20the%20most%20dramatic%20manifestation%20of%20the%20fact%20that%20in%20General%20Relativity%2C%20causal%20structure%20is%20dynamical%20and%20spacetimes%20can%20be%20separated%20into%20distinct%20regions%20by%20causal%20boundaries.%20Causal%20set%20quantum%20gravity%20is%20an%20approach%20to%20quantum%20gravity%20in%20which%20causal%20relations%20between%20spacetime%20points%20constitute%20the%20basic%20structure%20on%20which%20the%20theory%20is%20based.%20This%20raises%20the%20question%20how%20a%20discrete%20horizon%20can%20be%20identified%20in%20a%20causal%20set.%20In%20our%20paper%2C%20we%20first%20construct%20a%20local%20diagnostic%20to%20approximate%20a%20global%20concept%2C%20namely%20the%20event%20horizon%2C%20based%20on%20discrete%20timelike%20curves.%0A%20We%20then%20turn%20to%20the%20concept%20of%20an%20apparent%20horizon%2C%20which%20is%20based%20on%20local%20properties%20of%20geodesics%2C%20rather%20than%20global%20properties%20of%20the%20entire%20spacetime.%20We%20undertake%20first%20steps%20towards%20detecting%20apparent%20horizons%20in%20causal%20sets%2C%20using%20so-called%20ladders%20as%20tracers%20of%20null%20geodesics.%20We%20find%20that%20a%20discrete%20counterpart%20of%20the%20expansion%20changes%20sign%20across%20the%20black-hole%20horizon%2C%20as%20it%20should.%20Finally%2C%20we%20introduce%20the%20notion%20of%20a%20fuzzy%20ladder%2C%20which%20enables%20us%20to%20track%20null%20geodesics%20for%20larger%20intervals%20of%20the%20affine%20parameter.%20Thereby%2C%20we%20construct%20a%20portion%20of%20a%20discrete%20horizon%20in%20a%20toy-model%20for%20a%20black-hole%20spacetime%20in%201%2B1%20dimensions.&amp;rft.identifier=urn%3Adoi%3A10.48550%2FARXIV.2605.06813&amp;rft.aufirst=Astrid&amp;rft.aulast=Eichhorn&amp;rft.au=Astrid%20Eichhorn&amp;rft.au=Pedro%20Gamito&amp;rft.au=Nawder%20Stokes&amp;rft.date=2026"></span>
+    </div>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>

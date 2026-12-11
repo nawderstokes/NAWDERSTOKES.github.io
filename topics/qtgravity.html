@@ -44,19 +44,85 @@
 
   <main><div class="wrap">
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
-    <h1>Quasi-topological gravity</h1>
+    <h1>Quasi-Topological Gravity</h1>
 
     <h2>The problem</h2>
-    <p>TODO</p>
+    <p>General Relativity predicts as its unique spherically-symmetric vacuum solution a singular spacetime, the Schwarzschild spacetime</p>
+    $$
+    \mathrm ds^2 = - f(r) \mathrm dt^2 + \frac{\mathrm dr}{f(r)} + r^2 \mathrm d\Omega_2^2 \,, \qquad f(r) = \left(1 - \frac{2M}{r}\right)\,,
+    $$
+    <p>where $M$ is an integration constant and $\mathrm d\Omega_2$ is the line-element of the sphere $S^2$. By singular spacetime, the behavior of $f(r \to 0)$ is meant.<br>
+    Up until recently, the study of so-called regular black-holes amounted to choosing a modified function $f(r)$ that does not diverge as $r \to 0$. A famous example is the Hayward spacetime </p>
+    $$
+    f_{\rm H}(r) = 1 - \frac{2M r^2}{r^3 + 2M \ell^2} \,,
+    $$
+    where $\ell$ is a new length scale that can be interpreted physically as the size of the core. But, it is now possible, within the framework of quasi-topological gravity, to reconstruct a four-dimension gravitational action whose spherically-symmetric solution is $f_{\rm H}$ or any other choice of $f(r)$.  
 
-    <h2>Main approaches</h2>
-    <p>TODO</p>
+    </p>
+    <h2>The framework</h2>
+    <p>
+    Consider a four-dimensional spherically symmetric spacetime</p>
+    $$
+      \mathrm d s^2 = -h(r)\,\mathrm d  t^2 + \frac{\mathrm d  r^2}{f(r)} + r^2 \mathrm d \Omega^2 .
+    $$
+    <p>This theory can be recast as the solution to a four-dimensional gravitational theory</p> 
+    $$
+        S[g] = \frac{1}{16\pi G_N} \int \mathrm d^4x \sqrt{-g} \ \mathcal{L}_g(\Lambda, g_{ab}, R_{abcd}, \nabla_a) \,,
+    $$
+    <p>with second-order equations of motion on warped-product backgrounds</p>
+    $$ \tag{1}
+        \mathrm d  s^2 = q_{ab} \mathrm d  y^a \mathrm d  y^b + \varphi(y)^2 \gamma_{ij}(\theta) \mathrm d  \theta^i \mathrm d  \theta^j \,,
+    $$
+    <p>where $q$ is a two-dimensional metric and $\varphi(y)$ is a scalar field. Note that~\eqref{eq:metric} can be written in this form. Consequently, the four-dimensional action can be written as a 2-dimensional Horndeski action in the fields $(q_{ab}, \varphi(y))$</p>
+    $$
+        S_{\rm 2D}[q, \varphi] = \frac{\Sigma_2}{16\pi G_N} \int \mathrm d^2y \sqrt{-q} \ \varphi^2 \mathcal{L}_g\bigg|_{(1)}\,,
+    $$
+    <p>where the Lagrangian $\mathcal{L}_g$ from the four-dimensional action is evaluated on the warped-product background, and the angular part has been integrated out. Symmetric criticality, applicable here due to the compact symmetry group $S^2$, states that the field equations of the $4d$ action $S[g]$ evaluated on the warped-product background are equivalent to the field equations of $S_{\rm 2D}$. Thus, it holds</p>
+    $$
+        \begin{split}
+        \mathcal{G}_{\mu\nu} &:= \frac{1}{\sqrt{-g}} \frac{\delta S}{\delta g^{\mu\nu}} \bigg|_{(1)} \\
+        &= \frac{2}{\varphi^2} \mathcal{E}_{ab} \delta^{a}_{\mu} \delta^{b}_{\nu} - \frac{1}{2 \varphi} \mathcal{E}_\varphi \gamma_{ij} \delta^{i}_{\mu} \delta^{j}_{\nu}\,,
+        \end{split}
+    $$
+    <p>where $\mathcal{E_{ab}}$ and $\mathcal{E}_\varphi$ are the metric and scalar variations of $S_{\rm 2D}$, respectively. Consequently, the vacuum field equations for the four-dimensional gravitational theory evaluated on the warped-product background is $\mathcal{G}_{\mu\nu} = 0$. In the presence of matter, the right-side is complemented by an energy-momentum tensor, yielding</p>
+    $$
+      \frac{1}{\varphi^2} \mathcal{E}_{ab} \delta^{a}_{\mu} \delta^{b}_{\nu} - \frac{1}{\varphi} \mathcal{E}_\varphi \gamma_{ij} \delta^{i}_{\mu} \delta^{j}_{\nu} = 8 \pi G_N T_{\mu\nu}\,,
+    $$
+    <p>where, denoting the kinetic term of the scalar field by $\chi = \nabla_a \varphi \nabla^a \varphi$,</p>
+    $$
+    \begin{split}
+        \mathcal{E}_{ab} &= \beta \nabla_a \nabla_b \varphi - q_{ab} \left(\frac{1}{2}\alpha + \beta \Box \varphi\right) + (\partial_\chi \alpha - \partial_\varphi \beta) \nabla_a \nabla_b \varphi \,, \\
+        \mathcal{E}_\varphi &= - \beta \mathcal{R} + 2 \partial_\varphi \beta \Box \varphi + \partial_\varphi \alpha - 2\partial_\varphi (\partial_\chi \alpha - \partial_\varphi \beta) \chi - 2(\partial_\chi \alpha - \partial_\varphi \beta) \Box \varphi \\
+        &\quad - 2\partial_\chi(\partial_\chi \alpha - \partial_\varphi \beta) \nabla_a \varphi \nabla^a \chi + 2 \partial_\chi \beta\left(\left(\Box \varphi\right)^2 - \nabla_a\nabla_b \varphi \nabla^a\nabla^b \varphi \right)\,.
+    \end{split}
+        $$
+
+    </p>
 
     <h2>Where my work fits</h2>
-    <p>TODO, with links to your projects, e.g. <a href="../research.html">Research</a>.</p>
+    <p>So far, the work in this framework has concentrated on the simplified case of</p>
+    $$
+    \partial_\chi \alpha - \partial_\varphi \beta = 0\,.
+    $$
+    These so-called 'integrable theories' satisfy $h(r) = f(r)$ and thus that the spherically-symmetric spacetime is only dependent on one metric function. <br>
+    My research (that can be found <a href="../research.html">here</a>) concentrates on the case $h(r) \neq f(r)$ and as an illustrative example, on the case of a black hole in a dark matter halo.
+    </p>
 
     <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <div class="csl-bib-body" style="line-height: 1.35; ">
+    <div class="csl-entry" style="clear: left; ">
+        <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[1]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">J. Borissova and R. Carballo-Rubio, Regular black holes from pure gravity in four dimensions, Phys. Rev. D <b>113</b>, 124004 (2026).</div>
+      </div>
+      <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1103%2F6x2z-qbkh&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Regular%20black%20holes%20from%20pure%20gravity%20in%20four%20dimensions&amp;rft.jtitle=Physical%20Review%20D&amp;rft.stitle=Phys.%20Rev.%20D&amp;rft.volume=113&amp;rft.issue=12&amp;rft.aufirst=Johanna&amp;rft.aulast=Borissova&amp;rft.au=Johanna%20Borissova&amp;rft.au=Ra%C3%BAl%20Carballo-Rubio&amp;rft.date=2026-06-02&amp;rft.pages=124004&amp;rft.issn=2470-0010%2C%202470-0029"></span>
+      <div class="csl-entry" style="clear: left; ">
+        <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[2]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">P. Bueno, P. A. Cano, and R. A. Hennigar, Regular black holes from pure gravity, Physics Letters B <b>861</b>, 139260 (2025).</div>
+      </div>
+      <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1016%2Fj.physletb.2025.139260&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Regular%20black%20holes%20from%20pure%20gravity&amp;rft.jtitle=Physics%20Letters%20B&amp;rft.stitle=Physics%20Letters%20B&amp;rft.volume=861&amp;rft.aufirst=Pablo&amp;rft.aulast=Bueno&amp;rft.au=Pablo%20Bueno&amp;rft.au=Pablo%20A.%20Cano&amp;rft.au=Robie%20A.%20Hennigar&amp;rft.date=2025-02&amp;rft.pages=139260&amp;rft.issn=03702693&amp;rft.language=en"></span>
+      <div class="csl-entry" style="clear: left; ">
+        <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[3]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">J. Borissova, $g_{tt}g_{rr} =-1$ black hole thermodynamics in general quasi-topological gravity, Phys. Rev. D <b>114</b>, 064038 (2026).</div>
+      </div>
+      <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1103%2Fgbdk-xm4c&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=%24g_%7Btt%7Dg_%7Brr%7D%20%3D-1%24%20black%20hole%20thermodynamics%20in%20general%20quasi-topological%20gravity&amp;rft.jtitle=Physical%20Review%20D&amp;rft.stitle=Phys.%20Rev.%20D&amp;rft.volume=114&amp;rft.issue=6&amp;rft.aufirst=Johanna&amp;rft.aulast=Borissova&amp;rft.au=Johanna%20Borissova&amp;rft.date=2026-09-08&amp;rft.pages=064038&amp;rft.issn=2470-0010%2C%202470-0029"></span>
+    </div>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
