@@ -65,6 +65,7 @@ a { color: var(--accent); }
   padding: 1.1rem 1.3rem;
   margin: 1.2rem 0;
 }
+
 .card h2 { margin-top: 0; }
 .meta { color: var(--muted); font-size: .82rem; margin: 0 0 .6rem; }
 .tags { margin: .6rem 0; }
@@ -212,3 +213,14 @@ main p, main li {
   hyphens: auto;
   text-wrap: pretty;
 }
+
+.card-soon {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.1rem 1.3rem;
+  margin: 1.2rem 0;
+  opacity: .65;
+  cursor: default;
+}
+.card-soon h2 { color: var(--muted); margin-top: 0; }
