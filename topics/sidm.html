@@ -46,17 +46,72 @@
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
     <h1>Self-Interacting Dark Matter (SIDM)</h1>
 
-    <h2>The problem</h2>
-    <p>TODO</p>
+    Cold Dark Matter (CDM) is one facet of the $\Lambda$CDM standard model of cosmology, with the other being the cosmological constant $\Lambda$ responsible for the current accelerated expansion of the universe. CDM is the leading solution to the problem of missing gravity, wehereby at many astronomical scales (galactic, cluster, and cosmological scales), there is "something" missing in our current understanding of particle physics ad gravity to explain observations. The naming of CDM comes from the idea that it is non-relativistic (hence cold). <br>
+    Despite its successes, CDM is known to not match perfectly in certain observations, which is explained below. The most infamous example being the cusp-core problem. To alleviate these problems, in 2001, an alternative model, where dark matter interacts with itself has been put forward to solve these issues. This so-called self-interacting dark matter (SIDM) is characterised by an interaction cross-section per mass $\sigma/m$ and a mean-free-path</p>
+    $$
+    \lambda = \frac{m}{n \sigma}\,,
+    $$
+    <p> where $n$ is the local number density of SIDM particles.</p>
 
-    <h2>Main approaches</h2>
-    <p>TODO</p>
+    <h2>The missing gravity problem</h2>
+
+    <p>Cold Dark Matter (CDM) is one facet of the $\Lambda$CDM standard model of cosmology, with the other being the cosmological constant $\Lambda$ responsible for the current accelerated expansion of the universe. CDM is the leading solution to the problem of missing gravity, wehereby at many astronomical scales (galactic, cluster, and cosmological scales), there is "something" missing in our current understanding of particle physics ad gravity to explain observations. <br>
+    The historically most important example is the observation of rotation curves in nearby galaxies. From Newtonian gravity alone (which is the correct limit of general relativity at this scale) we know that the velocity of bodies in the gravitational potential of a galaxy follow Kepler's law</p>
+    $$
+    v_{\rm circ}(r) = \sqrt{\frac{G_N M(r)}{r}} \,,
+    $$
+    <p>where $M(r)$ is the enclosed mass at radius $r$ from the center of the galaxy,</p>
+    $$
+    M(r) = 4\pi \int \mathrm dr' r'^2 \rho(r')
+    $$
+    <p>Thus, if the enclosed mass can be effectively resumed to a point at the center $M(r) \sim \delta(r)$ and thus $v_{\rm circ} \sim r^{-1/2}$. But, the observation of Rubin et al. in 1970 showed $v_{\rm circ} \sim {\rm const.}$ at large radius. This implied that there is more mass than is observed with our telescopes and that the mass density satisfies $\rho \sim r^{-2}$. The introduction of a "dark matter" that satisfies this density dependence is the natural next step. <br>
+    The most famous example of density dependence, which is supplied by early simulations of cold dark matter is the Navarro-Frenk-White (NFW) profile </p>
+    $$
+    \rho(r) = \frac{\rho (r/r_s)}{(1 + (r/r_s))^2}\,,
+    $$
+    <p>where $r_s$ and $\rho_s$ are a characteristic scale and density, respectively. Importantly for SIDM, the simulation of dark matter from the first galaxies all the way to today is done using so-called macroparticles. These are stand-ins for a large collection of dark matter particles (usually with mass around $10^6 M_{\odot}$) and introduced to render the simulation tractable computationally. This is fine as long as the dark matter particles do not interact among themselves, which is where it goes wrong when switching to SIDM. </p>
+    
+    <h2>Discrepancies between simulations and observations </h2>
+    <p>There are three main discrepancies between the observations of the galaxy and the simulation of CDM. These are:
+      <ul>
+        <li> the missing satellite problem, where there are less observed satellite galaxies of the Milky Way (only around 50 down to $\sim 300M_{\odot}$) than there are satellite galaxies in the cosmological simulations with CDM. Of course, this could be an observational problem rather than a problem of CDM: the missing satellites may just be too faint to have been observed so far. This is a hotly researched topic.  </li>
+        <li> the cusp-core problem, where the density of DM goes as $\rho(r) \sim r^{-\gamma}$ for $\gamma \in (0.8, 1.4)$ near the center, whereas certain low mass DM-dominated galaxies prefer $\gamma \in (0, 0.5)$, i.e. flat profiles. The most modern perspective is that, when including baryonic feedback, e.g. the influence of star formation on the gravitational potential, $\gamma$ is dependent on the type of galaxy, ranging from $\gamma \sim -1.5$ for ultrafaint dwarf galaxies to $\gamma \sim 0$ for bright dwarfs. As we will see below, a velocity-dependent self-interaction between dark matter particles can generically match these expectations. </li>
+        <li> the diversity problem, where observations find many different DM density profiles, whereas simulations only observe similar density profiles. This points to a general fact that the formation history of a dark matter halo leads to different outcomes, and thus, intuitively, chaotic aspects in this formation are needed. We will return to this point below. </li>
+      </ul> </p>
+
+    <h2>SIDM as a solution to the discrepancies</h2>
+    
+    <p>Allowing for self-interactions between dark matter particles amounts to associating a cross-section per mass $\sigma / m$ to the dark matter particle, and thus a mean-free path $\lambda$. The reason for associating a mass-normalised cross-section is that the particle physics models underlying the self-interaction only determines this ratio. The introduction of self-interactions has the following effects:
+      <ul>
+        <li> isothermal velocity dispersion. Self-interactions transport heat from the cold inner region of the DM halo thermalising the region, and leading to a constant velocity dispersion with radius. The velocity distribution function of SIDM becomes more like a Maxwell-Boltzmann distribution $v(r) \sim e^{-a r^2}$ compared to CDM. </li>
+        <li> reduced central density. Self-interaction drives low-entropy particles out of the central region, leading to a lower density at small radii. This is how self-interactions are expected to solve the cusp-core problem.</li>
+        <li> spherical halo shape. DM halos are triaxial, but collisions isotropise DM particle velocities and reduce ellipticity. Indeed, the 3D shape of halos may well turn out to be the best way to differentiate CDM from SIDM. </li>
+      </ul> </p>
+    <p> Self-interactions make the assembly history of the halo visible through core size and central density, whereas this is visible in CDM halos only in the mass-concentration ratio. This is because gravitational collapse is largely unaffected by self-interactions due its rapid timescale (relative to e.g. the Hubble time) and self-interactions only cumulatively play a role in determining the shape of the halo profile. This indicates a dependence on time for SIDM halos contrary to CDM halos, and leaves much of the formation history of the DM halo to statistical fluctuations, increasing the diversity of density profiles for halos with the same maximal circular velocity. A further ingredient to the diversity of the inner halo profiles is in the dependence on the DM-baryon ratio in the inner halo, which affects the thermalisation rates. The complicated inner play of these two components leads to vastly different results on a case-by-case basis.
+    </p>
 
     <h2>Where my work fits</h2>
-    <p>TODO, with links to your projects, e.g. <a href="../research.html">Research</a>.</p>
+    <p> As mentioned above, simulating SIDM in the short mean-free path (SMFP) regime, i.e. where the mean-free path is small compared to the characteristic scale of gravitational interactions (Jeans length), is more tricky because the frequent collisions/interactions make the use of macroparticles as stand-ins for the behaviour of millions of microparticles unjustified. A recent work has proposed expanding the Maxwell-Boltzmann velocity dispersion of the SIDM particles to first-order out of equilibrium (Chapman-Enskog expansion) to effectively model the velocity dispersion of SIDM near the galactic center in the SMFP regime. Then, it is proposed to coarse-grain the resulting equations of motion to obtain the equations of motion of the macroparticles (the simulated particles). This coarse-graining preserves the details of the DM self-interaction in the form of an effective force between the macroparticles. The details of my work on determining whether this method is adapted to current simulation setups can be found <a href="../research.html">here</a>. </p>
 
     <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <div class="csl-bib-body" style="line-height: 1.35; ">
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[1]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">M. Ramos, T. Cohen, and M. Lisanti, <i>First-Principles Formalism for Simulating Self-Interacting Dark Matter</i>, arXiv:2512.17998.</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.48550%2FarXiv.2512.17998&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=preprint&amp;rft.title=First-Principles%20Formalism%20for%20Simulating%20Self-Interacting%20Dark%20Matter&amp;rft.description=It%20is%20plausible%20that%20the%20dark%20matter%20particles%20have%20non-gravitational%20interactions%20among%20themselves.%20If%20such%20self%20interactions%20are%20large%20enough%2C%20they%20could%20leave%20an%20imprint%20on%20the%20morphology%20of%20galaxies.%20These%20effects%20can%20be%20studied%20with%20numerical%20simulations%2C%20which%20serve%20as%20the%20primary%20tool%20to%20predict%20the%20non-linear%20evolution%20of%20galactic%20structure.%20A%20standard%20assumption%20is%20that%20the%20course-grained%20phase-space%20distribution%20of%20the%20macroscopic%20simulation%20particles%20follows%20the%20same%20evolution%20equation%20as%20that%20of%20the%20fundamental%20dark%20matter%20particles.%20This%20Letter%20tests%20this%20assumption%20directly%20for%20the%20case%20of%20frequent%20dark%20matter%20scatterings%2C%20demonstrating%20that%20this%20is%20not%20generically%20true.%20Specifically%2C%20we%20develop%20a%20first-principles%20map%20from%20a%20microscopic%20particle%20physics%20description%20of%20self-interacting%20dark%20matter%20to%20a%20representation%20of%20macroscopic%20simulation%20particles%20for%20theories%20in%20the%20short-mean-free-path%20regime.%20Using%20this%20procedure%2C%20we%20show%20the%20emergence%20of%20an%20effective%20force%20between%20the%20simulation%20particles%20and%20derive%20their%20interaction%20cross%20section%2C%20which%20depends%20on%20the%20one%20from%20fundamental%20particle%20physics.%20This%20work%20provides%20the%20first%20explicit%20map%20from%20particle%20physics%20to%20simulation%2C%20which%20will%20facilitate%20exploring%20the%20phenomenological%20implications%20for%20galactic%20dynamics.&amp;rft.identifier=urn%3Adoi%3A10.48550%2FarXiv.2512.17998&amp;rft.aufirst=Maria&amp;rft.aulast=Ramos&amp;rft.au=Maria%20Ramos&amp;rft.au=Timothy%20Cohen&amp;rft.au=Mariangela%20Lisanti&amp;rft.date=2025-12-19"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[2]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">M. Cirelli, A. Strumia, and J. Zupan, <i>Dark Matter</i>, arXiv:2406.01705.</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.48550%2FarXiv.2406.01705&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=preprint&amp;rft.title=Dark%20Matter&amp;rft.description=We%20review%20observational%2C%20experimental%20and%20theoretical%20results%20related%20to%20Dark%20Matter.&amp;rft.identifier=urn%3Adoi%3A10.48550%2FarXiv.2406.01705&amp;rft.aufirst=Marco&amp;rft.aulast=Cirelli&amp;rft.au=Marco%20Cirelli&amp;rft.au=Alessandro%20Strumia&amp;rft.au=Jure%20Zupan&amp;rft.date=2025-12-03&amp;rft.language=en"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[3]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">M. Dutta and S. Mahapatra, Mini-review on self-interacting dark matter, Eur. Phys. J. Spec. Top. <b>233</b>, 2113 (2024).</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1140%2Fepjs%2Fs11734-024-01121-6&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Mini-review%20on%20self-interacting%20dark%20matter&amp;rft.jtitle=The%20European%20Physical%20Journal%20Special%20Topics&amp;rft.stitle=Eur.%20Phys.%20J.%20Spec.%20Top.&amp;rft.volume=233&amp;rft.issue=11-12&amp;rft.aufirst=Manoranjan&amp;rft.aulast=Dutta&amp;rft.au=Manoranjan%20Dutta&amp;rft.au=Satyabrata%20Mahapatra&amp;rft.date=2024-10&amp;rft.pages=2113-2128&amp;rft.spage=2113&amp;rft.epage=2128&amp;rft.issn=1951-6355%2C%201951-6401&amp;rft.language=en"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[4]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">V. C. Rubin and W. K. Ford Jr., Rotation of the Andromeda Nebula from a Spectroscopic Survey of Emission Regions, ApJ <b>159</b>, 379 (1970).</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1086%2F150317&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Rotation%20of%20the%20Andromeda%20Nebula%20from%20a%20Spectroscopic%20Survey%20of%20Emission%20Regions&amp;rft.jtitle=The%20Astrophysical%20Journal&amp;rft.stitle=ApJ&amp;rft.volume=159&amp;rft.aufirst=Vera%20C.&amp;rft.aulast=Rubin&amp;rft.au=Vera%20C.%20Rubin&amp;rft.au=W.%20Kent%2C%20Jr.%20Ford&amp;rft.date=1970-02&amp;rft.pages=379&amp;rft.issn=0004-637X%2C%201538-4357&amp;rft.language=en"></span>
+  </div>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
