@@ -45,14 +45,14 @@
   </header>
 
   <main><div class="wrap">
-    <p>
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
     <h1>On the scale-free gravity model of Horndeski theory and its cosmological adaptability</h1>
     <p class="meta">Bachelor's thesis · 2023 · Supervisor: Luca Amendola</p>
 
     <h2>Introduction</h2> 
-      As touched on in its dedicated summary (<a href="../topics/horndeski-theory.html">here</a>) Horndeski theory is used extensively in modern cosmology for its ability to model dynamical dark energy in a relatively simple model. Indeed, Horndeski theory only adds a single scalar field to the tensorial gravitational field and additionally does so in a way that keeps the field equations second-order in field derivatives.
-    <h2>The question</h2>
+      As touched on in its dedicated summary (<a href="../topics/horndeski-theory.html">here</a>), Horndeski theory is used extensively in modern cosmology for its ability to model dynamical dark energy in a relatively simple model. Indeed, Horndeski theory only adds a single scalar field to the tensorial gravitational field and additionally does so in a way that keeps the field equations second-order in field derivatives.
+    
+      <h2>The setup</h2>
       I set out to analyse the model of Horndeski theory in which the effects of the scalar field are hidden at first-order in perturbation theory. We had shown that the effects of the modification of General Relativity on the potential function $\Psi$ can be written</p>
       $$\Upsilon = h_1 \left(1 + \frac{\alpha_t k^2}{m^2 + k^2}\right)\,.$$
       <p> Transformed back to position space, this becomes for the potential function</p>
@@ -68,13 +68,58 @@
       \end{split}
       $$
 
-    <h2>What I did</h2>
+    <h2>The link to Kinetic Gravity Braiding</h2>
+    <p>Thus, the action that I considered can be written on the level of the Horndeski action and in the Einstein frame (where the Ricci scalar is not minimally coupled)</p>
+    $$
+    S = \int \mathrm d^4x \sqrt{-g} \left(R f(\phi) + G_2(\phi, X) + f'(\phi)\ln X \Box \phi\right)\,.
+    $$
+    <p>Following a conformal transformation to the Jordan frame (where the Ricci scalar is minimally coupled), the above action can be written in the form</p>
+    $$
+    S = \int \mathrm d^4 x \sqrt{-g} \left(R + K(\phi, X) - G(\phi, X)\Box \phi\right)\,,
+    $$
+    <p>which is known as Kinetic Gravity Braiding (KGB). It is named as such because the last term introduces a kinetic mixing term between the metric field and the scalar field (symbolically $G \partial g \partial \phi$). Note that our model can only be transformed into the KGB form under the assumption on the function $f(\phi)$ which defines the map. Thus, KGB appears only as a restriction of our model.</p>
+
     <h2>Results</h2>
-    <h2>What's next</h2>
+    <p>To distance ourselves from the $\Lambda$CDM model, we chose</p>
+    $$G_2(\phi, X) = X - V(\phi)\,,
+    $$
+    <p>for $V(\phi)$ some potential function of the scalar field. Furthermore, in the limited scope of this bachelor thesis, the preliminary cases of $f(\phi) = \alpha$ and $f(\phi) = \alpha + \beta \phi$ were considered, both in a universe of only matter. The latter specification implies that the Friedmann equation will include on $\rho_m$ the energy density of matter as source. The result for numerical integration of the density parameter $\Omega_m(N)$ and $\Omega_\phi(N)$, where $N(t) = \ln a(t)$, is shown below.
     </p>
 
+    <figure class="fig-medium">
+      <img
+        src="../figures/cosmological_evolution_constantf.pdf"
+        alt="cosmological-evolution-constantf" />
+      <figcaption>The numerical solution to the Friedman equations with the current observed values for $\Omega_M$ and $\omega_\phi$ as initial conditions and $f(\phi) = \alpha$.</figcaption>
+    </figure>
+    <figure class="fig-medium">
+      <img
+        src="../figures/cosmological_evolution_linearf.pdf"
+        alt="cosmological-evolution-linearf" />
+      <figcaption>The numerical solution to the Friedman equations with the current observed values for $\Omega_M$ and $\omega_\phi$ as initial conditions and $f(\phi) = \alpha + \beta \phi$.</figcaption>
+    </figure>
+
+    <p> The parameter $w_{\rm eff}$ is the so-called effetive equation of state (EoS) parameter and links the energy makeup of the universe. In case of $w_{\rm eff} < -1/3$, the universe is in an accelerated expansion phase. As the plots show, the linear $f(\phi)$ delays the advent of accelerated expansion slightly. </p>
+
+    <h2>What's next</h2>
+  
+    <p> Firstly, a study that was started during my bachelor's thesis and that can now be completed was the phase space analysis of the equations of motion and the search for attractors. Furthermore, testing the stability of the scalar field is an important step towards putting the model on solid theoretical footing. Finally, with the new DESI BAO results measuring the time-dependence of the EoS parameter $w(t)$ of dark energy, an obvious next step is fit to that data. </p>
+
     <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <div class="csl-bib-body" style="line-height: 1.35; ">
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[1]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">T. Clifton, P. G. Ferreira, A. Padilla, and C. Skordis, Modified Gravity and Cosmology, Physics Reports <b>513</b>, 1 (2012).</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1016%2Fj.physrep.2012.01.001&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Modified%20Gravity%20and%20Cosmology&amp;rft.jtitle=Physics%20Reports&amp;rft.stitle=Physics%20Reports&amp;rft.volume=513&amp;rft.issue=1-3&amp;rft.aufirst=Timothy&amp;rft.aulast=Clifton&amp;rft.au=Timothy%20Clifton&amp;rft.au=Pedro%20G.%20Ferreira&amp;rft.au=Antonio%20Padilla&amp;rft.au=Constantinos%20Skordis&amp;rft.date=2012-03&amp;rft.pages=1-189&amp;rft.spage=1&amp;rft.epage=189&amp;rft.issn=03701573"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[2]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">L. Amendola, D. Bettoni, A. M. Pinho, and S. Casas, Measuring Gravity at Cosmological Scales, Universe <b>6</b>, 20 (2020).</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.3390%2Funiverse6020020&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Measuring%20Gravity%20at%20Cosmological%20Scales&amp;rft.jtitle=Universe&amp;rft.stitle=Universe&amp;rft.volume=6&amp;rft.issue=2&amp;rft.aufirst=Luca&amp;rft.aulast=Amendola&amp;rft.au=Luca%20Amendola&amp;rft.au=Dario%20Bettoni&amp;rft.au=Ana%20Marta%20Pinho&amp;rft.au=Santiago%20Casas&amp;rft.date=2020-01-22&amp;rft.pages=20&amp;rft.issn=2218-1997&amp;rft.language=en"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[3]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">V. Faraoni and E. Gunzig, <i>Einstein Frame or Jordan Frame ?</i>, arXiv:astro-ph/9910176.</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.48550%2FarXiv.astro-ph%2F9910176&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=preprint&amp;rft.title=Einstein%20frame%20or%20Jordan%20frame%20%3F&amp;rft.description=Scalar-tensor%20theories%20of%20gravity%20can%20be%20formulated%20in%20the%20Jordan%20or%20in%20the%20Einstein%20frame%2C%20which%20are%20conformally%20related.%20The%20issue%20of%20which%20conformal%20frame%20is%20physical%20is%20a%20contentious%20one%3B%20we%20provide%20a%20straightforward%20example%20based%20on%20gravitational%20waves%20in%20order%20to%20clarify%20the%20issue.&amp;rft.identifier=urn%3Adoi%3A10.48550%2FarXiv.astro-ph%2F9910176&amp;rft.aufirst=Valerio&amp;rft.aulast=Faraoni&amp;rft.au=Valerio%20Faraoni&amp;rft.au=Edgard%20Gunzig&amp;rft.date=1999-10-09"></span>
+  </div>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
