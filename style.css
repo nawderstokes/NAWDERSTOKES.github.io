@@ -186,7 +186,7 @@ figure {
 }
 
 figure.fig-small  { max-width: 10rem; }
-figure.fig-medium { max-width: 25rem; }
+figure.fig-medium { max-width: 40rem; }
 figure.fig-large  { max-width: 50rem; }
 
 figure img {

@@ -81,13 +81,83 @@
     </figure>
     
     <h2>A causal-set intrinsic measurement of geodesic expansion</h2>
+    <p>A major advance of this project was the realisation that the event horizon, defined as the bounndary of past of future timelike infinity (see figure below), is not measurable in the study of manifoldlike causal set. This is because we can only ever approximate subsets of the full spacetime and thus, the event horizon relying on the knowledge of the full spacetime, will elude us. </p>
     
-    <h2>Results</h2>
-    <h2>What's next</h2>
+    <figure class="fig-medium">
+      <img
+        src="../figures/penrose_diagram_fullschwarzschild.pdf"
+        alt="schwarzschild-penrose-diagram" />
+      <figcaption>The Penrose-Carter diagram of the maximally extended $(1+1)d$ Schwarzschild spacetime. The spacetime that we are working with encompassses the regions I and II, and thus the event horizon is the separation between these two regions. In this diagram, it is easier to uderstand how the knowledge of the full extent of regions I and II is needed to determine the event horizon.</figcaption>
+    </figure>
+
+    <p>Instead of the event horizon, there is a locally defined version of the black-hole horizon that we may have a chance of decoding: the trapping horizon. It is defined as the surface where the geodesic expansion of one of the families of null geodesics (outgoing and ingoing) is zero. In the continuum and in general, null geodesic expansion is given by</p>
+    $$
+    \Theta = \frac{1}{A}\frac{\mathrm dA}{\mathrm d\lambda}\,,
+    $$
+    <p> where $A$ is the cross-section of a bundle of null geodesics, and $\lambda$ is the affine parameter characterizing the position along the null geodesics. Intuitively, it is understood as a measure of how much nearby null geodesics approach (or distance) themselves from one another under the influence of the curvature of spacetime. In the case of the $(1+1)d$ Schwarzschild spacetime, it is the outgoing null geodesic expansion that changes sign, and thus the location of this change will define the trapping horizon. The null geodesic expansions can be computed analytically from the metric above and are </p>
+     $$
+     \Theta_{\rm in} = -\frac{2}{r} \,, \qquad \Theta_{\rm out} = \frac{1}{r}\left(1 - \frac{2M}{r}\right) \,,
+     $$
+    <p>where we see that the ingoing null geodesic expansion is always negative. This makes sense, because (as can be seen in the figure above), ingoing null geodesics always go to smaller $r$-coordinate. <br>
+     Thus, the roadmap is to discretise the expression for $\Theta$ and apply it a causal set approximation of null geodesics. The latter already existed in CST for flat causal set and was extended as part of this project to the black hole causal set case. In the figure below, the approximated geodesics of a Schwarzschild causal set are shown.
     </p>
 
+    <figure class="fig-large">
+      <img
+        src="../figures/colored_ladders_2026-03-19_1-2 copy.pdf"
+        alt="schwarzschild-ladders" />
+      <figcaption>The approximated continuum null geodesics of a causal set approximating $(1+1)d$ Schwarzschild spacetime. </figcaption>
+    </figure>
+    
+    <h2>Results</h2>
+    <p>We discretized the continuum null geodesic expansion</p>
+    $$
+    \frac{1}{A} \frac{\mathrm dA}{\mathrm d\lambda} = \Theta \leftarrow E_{I}^{ab,n} = \frac{1}{N_J} \sum_{J} \frac{D_{IJ}^{(a+n)(b+n)} - D_{IJ}^{ab}}{D^{ab}_{IJ}}\,,
+    $$
+    <p>where the sum is taken over nearby approximated null geodesics. The notion "nearby" is determined using the spatial distance function that can be defined in CST and $D_{IJ}$ denotes the spatial distance between null geodesic $I$ and one of its neighbours $J$. To determine how close this measurement $E$ is to the continuum expectation, we first applied to the case of a flat causal set (see below). The continuum expectation there is $\Theta = 0$. We measured $E_I$ for every single null geodesic and took the average of all the obtained values. The number of nearby null geodesic was set to $N_J = 10$. </p>
+
+    <figure class="fig-large">
+      <img
+        src="../figures/minkowski-expansion-final copy.pdf"
+        alt="minkowski-E" />
+      <figcaption>The value of ${\rm mean}(E)$ over 70 different causal sets approximating Minkowski spacetime. The weighted cumulative error shown in the plot gives precedence to more precise measurements.  </figcaption>
+    </figure>
+
+    <p> We find that the discretized geodesic expansion overestimates the expansion compared to the continuum by around $0.2$. This can be traced back to the summation over nearby geodesics, rather than infinitesimally close geodesics, and thus, to the discreteness. This is expected, and can be dealt with by subtracting this value from the measurement of ${\rm mean}(E)$ for the black-hole causal set. We performed that measurement for two different sets of causal sets: one set approximating interior $(1+1)d$ Schwarzschild spacetime and one set approximating exterior $(1+1)d$ Schwarzschild spacetime. From our continuum knowledge, we expect the first set to return a negative value, whereas the latter set to return a positive value. </p>
+
+    <figure class="fig-large">
+      <img
+        src="../figures/expansion_final_calibration copy.pdf"
+        alt="schwarzschild-E" />
+      <figcaption>The value of ${\rm mean}(E)$ over 70 (80) different causal sets approximating interior (exterior) Schwarzschild spacetime. As before, the weighted cumulative error shown in the plot gives precedence to more precise measurements.  </figcaption>
+    </figure>
+
+    <p> We find the result</p>
+    $$
+    \overline{\operatorname{mean}(E)}_{r < r_S} = -0.039 \pm 0.011 \,, \qquad \qquad \overline{\operatorname{mean}(E)}_{r > r_S} = 0.027 \pm 0.011\,.
+    $$
+    <p>Although we find the expected result, this is by no means statistically robust, as both results are compatible with the opposite sign result. Nevertheless, as a proof of principle, we have shown that one can define a concept of discrete horizon in CST using a discretized version of null geodesic expansion. </p>
+
+    <h2>What's next</h2>
+    <p> The next steps involve the step to three or four dimensions. This comes with non-negligeable obstacle that the null geodesic approximation only exists in two dimensions. Thus, first generalizing that result to four dimensions will need to come first. <br>
+    Another direction of further study is to understand what classes of continuum spacetimes can be sprinkled into a causal set through our method. We found that this works for any function $f(r)$ with one root, thus extremal charged black-hole causal sets can be found in this way. Also, certain regular black holes causal sets (extremal ones) can be found this way. Indeed, this was one aspect of our project. We used the methods explained above for the metric function</p>
+    $$
+    f(r) = 1 - \frac{2M r^2}{r^3 + 2M\ell^2}\,,
+    $$
+    where $\ell$ is the characteristic length scale of the black hole core. The metric with this function is Hayward spacetime (see <a href="../topics/qtgravity.html"> here </a> for further details). Studying aspects of regular black holes in CST is in itself interesting, due to the expectation that quantum effects will regularize the singularity of black holes in general relativity. </p>
+    
+
     <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <div class="csl-bib-body" style="line-height: 1.35; ">
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[1]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. Eichhorn, P. Gamito, and N. Stokes, <i>Towards Black-Hole Horizons and Geodesic Focusing in Causal Sets</i>.</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.48550%2FARXIV.2605.06813&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.type=preprint&amp;rft.title=Towards%20black-hole%20horizons%20and%20geodesic%20focusing%20in%20causal%20sets&amp;rft.rights=arXiv.org%20perpetual%2C%20non-exclusive%20license&amp;rft.description=The%20event%20horizon%20of%20a%20black%20hole%20is%20arguably%20the%20most%20dramatic%20manifestation%20of%20the%20fact%20that%20in%20General%20Relativity%2C%20causal%20structure%20is%20dynamical%20and%20spacetimes%20can%20be%20separated%20into%20distinct%20regions%20by%20causal%20boundaries.%20Causal%20set%20quantum%20gravity%20is%20an%20approach%20to%20quantum%20gravity%20in%20which%20causal%20relations%20between%20spacetime%20points%20constitute%20the%20basic%20structure%20on%20which%20the%20theory%20is%20based.%20This%20raises%20the%20question%20how%20a%20discrete%20horizon%20can%20be%20identified%20in%20a%20causal%20set.%20In%20our%20paper%2C%20we%20first%20construct%20a%20local%20diagnostic%20to%20approximate%20a%20global%20concept%2C%20namely%20the%20event%20horizon%2C%20based%20on%20discrete%20timelike%20curves.%0A%20We%20then%20turn%20to%20the%20concept%20of%20an%20apparent%20horizon%2C%20which%20is%20based%20on%20local%20properties%20of%20geodesics%2C%20rather%20than%20global%20properties%20of%20the%20entire%20spacetime.%20We%20undertake%20first%20steps%20towards%20detecting%20apparent%20horizons%20in%20causal%20sets%2C%20using%20so-called%20ladders%20as%20tracers%20of%20null%20geodesics.%20We%20find%20that%20a%20discrete%20counterpart%20of%20the%20expansion%20changes%20sign%20across%20the%20black-hole%20horizon%2C%20as%20it%20should.%20Finally%2C%20we%20introduce%20the%20notion%20of%20a%20fuzzy%20ladder%2C%20which%20enables%20us%20to%20track%20null%20geodesics%20for%20larger%20intervals%20of%20the%20affine%20parameter.%20Thereby%2C%20we%20construct%20a%20portion%20of%20a%20discrete%20horizon%20in%20a%20toy-model%20for%20a%20black-hole%20spacetime%20in%201%2B1%20dimensions.&amp;rft.identifier=urn%3Adoi%3A10.48550%2FARXIV.2605.06813&amp;rft.aufirst=Astrid&amp;rft.aulast=Eichhorn&amp;rft.au=Astrid%20Eichhorn&amp;rft.au=Pedro%20Gamito&amp;rft.au=Nawder%20Stokes&amp;rft.date=2026"></span>
+    <div class="csl-entry" style="clear: left; ">
+      <div class="csl-left-margin" style="float: left; padding-right: 0.5em;text-align: right; width: 1em;">[2]</div><div class="csl-right-inline" style="margin: 0 .4em 0 1.5em;">A. Bhattacharya, A. Mathur, and S. Surya, Null Geodesics from Ladder Molecules, Gen Relativ Gravit <b>55</b>, 32 (2023).</div>
+    </div>
+    <span class="Z3988" title="url_ver=Z39.88-2004&amp;ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fzotero.org%3A2&amp;rft_id=info%3Adoi%2F10.1007%2Fs10714-023-03074-y&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Null%20Geodesics%20from%20Ladder%20Molecules&amp;rft.jtitle=General%20Relativity%20and%20Gravitation&amp;rft.stitle=Gen%20Relativ%20Gravit&amp;rft.volume=55&amp;rft.issue=2&amp;rft.aufirst=Anish&amp;rft.aulast=Bhattacharya&amp;rft.au=Anish%20Bhattacharya&amp;rft.au=Abhishek%20Mathur&amp;rft.au=Sumati%20Surya&amp;rft.date=2023-02&amp;rft.pages=32&amp;rft.issn=0001-7701%2C%201572-9532&amp;rft.language=en"></span>
+  </div>
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
