@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-  <meta name="description" content="A short introduction to horndeski theory.">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
@@ -43,17 +43,45 @@
   </header>
 
   <main><div class="wrap">
-    <p>
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
     <h1>Shining a light on horizons in black hole causal set</h1>
     <p class="meta">Master's thesis · 2024-2026 · Supervisor: Astrid Eichhorn</p>
 
     My master's thesis project was at the interface of causal set quantum gravity and black hole physics. On the one hand, causal set theory (CST) postulates that spacetime is a discrete entity, called a causal set, made of spacetime atoms. On the other hand, our best theory of gravity general relativity predicts the existence of black holes, objects that trap even light behind a so-called event horizon. Thus, if the latter is true (and observations certainly seem to say that black holes exist), then there must be some notion of 'discrete horizon' in a causal set that corresponds to an event horizon at human scale.
 
-    <h2>Introduction</h2> 
-    <p></p>
     <h2>The question</h2>
-    <h2>What I did</h2>
+    <p>For this project, the guiding question was</p>
+    <div class="question">
+      <p>How is the horizon of a black hole encoded in a causal set?</p>
+    </div>
+    <p> Thus, we will need to first setup the basis of our study: the black-hole causal set. Then, the goal will be to analyse it to determine how the horizon that appears in the continuum spacetime appears in the discrete causal set. </p>
+
+    <h2>A black-hole causal set</h2> 
+    <p> As we are interested in studying causal sets that approximate black hole spacetime, we need to first construct such an object. To simplify matters, as this is to be a first study combining black hole physics and causal set quantum gravity, we will construct a manifoldlike causal set approximating the Schwarzschild spacetime with line-element </p>
+    $$
+    \mathrm ds^2 = - f(r) \mathrm dt^2 + \frac{\mathrm dr^2}{f(r)} \,, \qquad f(r) = 1 - \frac{2M}{r} \,.
+    $$
+    <p>where, we chose a $(1+1)d$ spacetime on one hand to simplify the analysis, but also because the important features of the causal structure of Schwarzschild spacetime is in the $(t, r)$ subspace. Note that the metric is written in this suggestive form to indicate that the choice of the metric function $f(r)$ is also a choice, and that our method is adaptable to different choices of $f(r)$. <br> 
+    Contrary to our construction of a causal set approximating Minkowski spacetime (<a href="../topics/cst.html">here</a>), which boasts a constant metric, the Schwarzschild metric above is no-constant. The method to follow here is to construct the unique outgoing and ingoing null geodesics that pass through each sprinkled point (see figure below), and determine which other sprinkled points are in the future lightcone defined by these two null geodesics. These points are thus in the causal future of the reference sprinkled point.
+    </p>
+    <figure class="fig-large">
+      <img
+        src="../figures/schwarzschild-geodesics.pdf"
+        alt="schwarzschild-geodesics" />
+      <figcaption>The ingoing (red) and outgoig (blue) null geodesics of $(1+1)d$ Schwarzschild spacetime.</figcaption>
+    </figure>
+    <p>
+      This process is iterated over all sprinkled points. The result is the causal set shown below.
+    </p>
+    <figure class="fig-large">
+      <img
+        src="../figures/schwarzschild-causet.pdf"
+        alt="schwarzschild-causet" />
+      <figcaption>A causal set approximating $(1+1)d$ Schwarzschild spacetime. The coordinates of the continuum spacetime are kept purposefully to appreciate the features of the causal structure of the black-hole spacetime.</figcaption>
+    </figure>
+    
+    <h2>A causal-set intrinsic measurement of geodesic expansion</h2>
+    
     <h2>Results</h2>
     <h2>What's next</h2>
     </p>

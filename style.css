@@ -224,3 +224,36 @@ main p, main li {
   cursor: default;
 }
 .card-soon h2 { color: var(--muted); margin-top: 0; }
+
+.question {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 4.5rem;        /* was 9rem; lower or remove for an even tighter box */
+  margin: 1rem auto;         /* was 2rem */
+  padding: .8rem 1.2rem;     /* was 1.5rem */
+  max-width: 40rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.question p {
+  margin: 0;
+  font-family: "Fraunces", "Source Serif 2", Georgia, serif;
+  font-size: 1.2rem;         /* was 1.3rem */
+  font-weight: 200;
+  font-style: italic;
+  line-height: 1.3;
+  text-align: center;
+  hyphens: none;
+}
+.question .label {
+  font-family: Inter, system-ui, sans-serif;
+  font-size: .7rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: .3rem;
+}
