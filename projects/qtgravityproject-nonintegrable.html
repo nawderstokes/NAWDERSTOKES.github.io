@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regular black holes from pure gravity</title>
+  <script>
+    try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <script data-goatcounter="https://nawderstokes.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <meta name="description" content="A short introduction to horndeski theory.">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body, {delimiters: [
+    {left: '$$', right: '$$', display: true},
+    {left: '$', right: '$', display: false}]});"></script>
+  <meta name="description" content="An in-depth introduction to my quasi-topological gravity project.">
+  <!-- same theme script, fonts and KaTeX block as your other pages -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="bar">
+        <p class="name">Nawder Stokes</p>
+        <button id="theme-toggle" type="button">Dark / Light</button>
+      </div>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../research.html">Research</a>
+        <a href="../code.html">Code</a>
+        <a href="../cv.html">CV</a>
+        <a href="../indepth.html" class="active">In-depth</a>
+      </nav>
+    </div>
+  </header>
+
+  <main><div class="wrap">
+    <p class="meta"><a href="../indepth.html">← In-depth</a></p>
+    <h1>Going beyond the integrability conditions in QTG (in progress)</h1>
+    <p class="meta"><span class="status">In progress</span> · started 2026 · Independent project</p>
+
+    As introduced in its own section (see <a href="../topics/qtgravity.html">here</a>), quasi-topological gravity now allows regular black hole solution to be recast as vacuum solution of a four-dimensional covariant gravitational theory. This allows novel studies of the dynamics of such spacetimes. To get acquainted with this framework, the following project seeks to understand what the assumptions of bounded curvature and geodesic completeness of the black-hole spacetime implies when no longer considering integrable theories. 
+    
+    <h2>The status quo</h2> 
+    <p>My study is the continuation of recent work by Carballo-Rubio et al., where the conditions of bounded curvature and geodesic completeness are used to determine the permissible exponents in a small-$r$ expansion of the metric functions $f(r)$ and $h(r)$ of a general spherically symmetric spacetime</p>
+    $$
+    \mathrm ds^2 = - h(r) \mathrm dt^2 + \frac{\mathrm dr^2}{f(r)} + r^2 \mathrm d\Omega_2^2 \,,
+    $$
+    <p>With this ansatz, they expand the metric functions as </p>
+    $$
+    f = f_0 + \sum_{k=n}^\infty f_k r^k \,, \qquad h = h_0 + \sum_{l=m}^\infty h_l r^l \,,
+    $$
+    <p>and the functions defining the class of black-hole solution as</p>
+    $$
+    \alpha = r^p \sum_{i=0}^\infty \alpha_i r^i \,, \qquad \beta = r^q \sum_{j=0}^\infty \beta_j r^j \,.
+    $$
+    <p>The assumption of bounded curvature implies $f_0 = 1$ and $f_1 = 0 = h_1$ as well as $n \in 2\mathbb{Z}$ and $m \in 2\mathbb{Z}$, whereas the assumption of geodesic completeness implies</p>
+    $$
+    \alpha(r, \chi) = a(r^2, \chi) \,, \qquad \beta(r, \chi) = r b(r^2, \chi)\,,
+    $$
+    <p>and thus, that $p \in 2 \mathbb{Z}$ and $q \in 2\mathbb{Z} + 1$. Finally, and crucially, the authors decided on assuming the integrability condition </p>
+    $$
+    \partial_\chi \alpha - \partial_r \beta = 0 \,,
+    $$
+    <p>which sets $h(r) = f(r)$. The integrability condition also implies the existence of a potential function $\Omega(r, \chi)$ such that</p>
+    $$
+    \alpha= \partial_r\Omega \,, \qquad \beta = \partial_\chi \Omega \,.
+    $$
+    <p>The general form of this potential is</p>
+    $$
+    \Omega = 2 r^3 \psi \Sigma(\psi) \Phi(r) \,,
+    $$
+    <p>where $\psi = (1- \chi)/r^2$ and from which the GR case is recovered for $\Sigma = 1 = \Phi$. Finally, the assumption $\Sigma = 1$ implies the constraints</p>
+    $$
+    p = n + q - 1 \,, \qquad \alpha_0 + n \beta_0 f_n = 0 \,, \qquad \alpha_0 - q \beta_0 f_n = 0 \,.
+    $$
+    <p> This implies $n=-q$, from which see that there is no odd value of $q$ for which $n$ is even, and thus, that these vacuum spacetimes are not regular in the sense of geodesically complete. </p>
+
+    <h2>Regularity conditions for non-integrable theories</h2>
+    <p>The starting point of my study is the relaxation of the integrability condition, which implies that $h(r) = f(r)$ is not necessarily satisfied. Recent work formalising this case has shown that one can nevertheless define a potential function $\Omega(r, \chi)$ with</p>
+    $$
+    \alpha= \frac{\partial_r\Omega}{\eta(r)} \,, \qquad \beta = \frac{\partial_\chi \Omega}{\eta(r)} \,,
+    $$
+    <p>where $\eta$ can be shown to be equal to $h(r)$ on-shell. Similarly to the case $\eta = 1$, and with the same $r \ll 1$ expansions for $f$, $h$, $\alpha$ and $\beta$, one finds the constraints</p>
+    $$
+    p = n+q-1 = n+m+s-1 \,, \qquad q\beta_0 + \underbrace{\frac{2 \Phi_0 h_m}{h_0^2}}_{=: \, k} m = \frac{\alpha_0}{f_n} \,, \qquad \alpha_0 + n \beta_0 f_n = 0 \,,
+    $$
+    where we expanded $\Phi(r) = \Phi_0 r^s$. We find that with two metric functions, regular theories, in the sense of bounded curvature and geodesically complete, are generically obtainable. For example, for $p = 4$, $q = -3$, $s = 2$, $n = 2$, $m=1$ and $k = 3$, the solution is regular.
+
+  </div></main>
+
+  <footer><div class="wrap">Last updated: December 2026</div></footer>
+  <!-- same theme-toggle script as your other pages -->
+   <script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var root = document.documentElement;
+    var current = root.getAttribute("data-theme") ||
+      (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    var next = current === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (e) {}
+  });
+</script>
+</body>
+</html>

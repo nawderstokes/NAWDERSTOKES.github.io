@@ -51,7 +51,7 @@
     <h2>The problem</h2>
     <p>General Relativity predicts as its unique spherically-symmetric vacuum solution a singular spacetime, the Schwarzschild spacetime</p>
     $$
-    \mathrm ds^2 = - f(r) \mathrm dt^2 + \frac{\mathrm dr}{f(r)} + r^2 \mathrm d\Omega_2^2 \,, \qquad f(r) = \left(1 - \frac{2M}{r}\right)\,,
+    \mathrm ds^2 = - f(r) \mathrm dt^2 + \frac{\mathrm dr^2}{f(r)} + r^2 \mathrm d\Omega_2^2 \,, \qquad f(r) = \left(1 - \frac{2M}{r}\right)\,,
     $$
     <p>where $M$ is an integration constant and $\mathrm d\Omega_2$ is the line-element of the sphere $S^2$. By singular spacetime, the behavior of $f(r \to 0)$ is meant.<br>
     Up until recently, the study of so-called regular black-holes amounted to choosing a modified function $f(r)$ that does not diverge as $r \to 0$. A famous example is the Hayward spacetime </p>
@@ -95,11 +95,13 @@
     \begin{split}
         \mathcal{E}_{ab} &= \beta \nabla_a \nabla_b \varphi - q_{ab} \left(\frac{1}{2}\alpha + \beta \Box \varphi\right) + (\partial_\chi \alpha - \partial_\varphi \beta) \nabla_a \nabla_b \varphi \,, \\
         \mathcal{E}_\varphi &= - \beta \mathcal{R} + 2 \partial_\varphi \beta \Box \varphi + \partial_\varphi \alpha - 2\partial_\varphi (\partial_\chi \alpha - \partial_\varphi \beta) \chi - 2(\partial_\chi \alpha - \partial_\varphi \beta) \Box \varphi \\
-        &\quad - 2\partial_\chi(\partial_\chi \alpha - \partial_\varphi \beta) \nabla_a \varphi \nabla^a \chi + 2 \partial_\chi \beta\left(\left(\Box \varphi\right)^2 - \nabla_a\nabla_b \varphi \nabla^a\nabla^b \varphi \right)\,.
+        &\quad - 2\partial_\chi(\partial_\chi \alpha - \partial_\varphi \beta) \nabla_a \varphi \nabla^a \chi + 2 \partial_\chi \beta\left(\left(\Box \varphi\right)^2 - \nabla_a\nabla_b \varphi \nabla^a\nabla^b \varphi \right)\,,
     \end{split}
         $$
-
-    </p>
+        <p>where $\alpha$ and $\beta$ define the class of spherically-symmetric solution that is being considered. For example, the case of general relativity is given by</p>
+        $$
+        \alpha_{\rm GR} = -2(\chi - 1) \,, \qquad \beta_{\rm GR} = -2r \,.
+        $$
 
     <h2>Where my work fits</h2>
     <p>So far, the work in this framework has concentrated on the simplified case of</p>

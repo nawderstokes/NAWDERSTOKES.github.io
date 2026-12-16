@@ -46,18 +46,48 @@
 
   <main><div class="wrap">
     <p class="meta"><a href="../indepth.html">← In-depth</a></p>
-    <h1>Regular black holes from pure gravity</h1>
+    <h1>Going beyond the integrability conditions in QTG (in progress)</h1>
     <p class="meta"><span class="status">In progress</span> · started 2026 · Independent project</p>
 
-    <h2>Introduction</h2> 
-    <h2>The question</h2>
-    <h2>What I did</h2>
-    <h2>Results</h2>
-    <h2>What's next</h2>
-    </p>
+    As introduced in its own section (see <a href="../topics/qtgravity.html">here</a>), quasi-topological gravity now allows regular black hole solution to be recast as vacuum solution of a four-dimensional covariant gravitational theory. This allows novel studies of the dynamics of such spacetimes. To get acquainted with this framework, the following project seeks to understand what the assumptions of bounded curvature and geodesic completeness of the black-hole spacetime implies for the radial dependence of matter density of the ambient dark matter halo. 
+    
+    <h2>The status quo</h2> 
+    <p>My study is the continuation of recent work by Carballo-Rubio et al., where the conditions of bounded curvature and geodesic completeness are used to determine the permissible exponents in a small-$r$ expansion of the metric functions $f(r)$ and $h(r)$ of a general spherically symmetric spacetime</p>
+    $$
+    \mathrm ds^2 = - h(r) \mathrm dt^2 + \frac{\mathrm dr^2}{f(r)} + r^2 \mathrm d\Omega_2^2 \,,
+    $$
+    <p>With this ansatz, they expand the metric functions as </p>
+    $$
+    f = f_0 + \sum_{k=n}^\infty f_k r^k \,, \qquad h = h_0 + \sum_{l=m}^\infty h_l r^l \,,
+    $$
+    <p>and the functions defining the class of black-hole solution as</p>
+    $$
+    \alpha = r^p \sum_{i=0}^\infty \alpha_i r^i \,, \qquad \beta = r^q \sum_{j=0}^\infty \beta_j r^j \,.
+    $$
+    <p>The assumption of bounded curvature implies $f_0 = 1$ and $f_1 = 0 = h_1$ as well as $n \in 2\mathbb{Z}$ and $m \in 2\mathbb{Z}$, whereas the assumption of geodesic completeness implies</p>
+    $$
+    \alpha(r, \chi) = a(r^2, \chi) \,, \qquad \beta(r, \chi) = r b(r^2, \chi)\,,
+    $$
+    <p>and thus, that $p \in 2 \mathbb{Z}$ and $q \in 2\mathbb{Z} + 1$. Finally, and crucially, the authors decided on assuming the integrability condition </p>
+    $$
+    \partial_\chi \alpha - \partial_r \beta = 0 \,,
+    $$
+    <p>which sets $h(r) = f(r)$. The integrability condition also implies the existence of a potential function $\Omega(r, \chi)$ such that</p>
+    $$
+    \alpha= \partial_r\Omega \,, \qquad \beta = \partial_\chi \Omega \,.
+    $$
+    <p>The general form of this potential is</p>
+    $$
+    \Omega = 2 r^3 \psi \Sigma(\psi) \Phi(r) \,,
+    $$
+    <p>where $\psi = (1- \chi)/r^2$ and from which the GR case is recovered for $\Sigma = 1 = \Phi$. Finally, the assumption $\Sigma = 1$ implies the constraints</p>
+    $$
+    p = n + q - 1 \,, \qquad \alpha_0 + n \beta_0 f_n = 0 \,, \qquad \alpha_0 - q \beta_0 f_n = 0 \,.
+    $$
+    <p> This implies $n=-q$, from which see that there is no odd value of $q$ for which $n$ is even, and thus, that these vacuum spacetimes are not regular in the sense of geodesically complete. </p>
 
-    <h2>Further reading</h2>
-    <ul><li>TODO: 2 to 4 good introductory references</li></ul>
+    <h2>Conditions on the dark matter halo</h2>
+
   </div></main>
 
   <footer><div class="wrap">Last updated: December 2026</div></footer>
